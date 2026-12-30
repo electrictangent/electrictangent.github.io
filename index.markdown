@@ -32,8 +32,8 @@ galleryitems:
   - title: Kitchen Benchtops
     description: >-
       Convert your kitchen with our beautifully crafted New Zealand native
-      timber kitchen bench top or stand-alone island. [See more
-      &hellip;](/gallery/kitchen.html)
+      timber kitchen bench top or stand-alone island. [See
+      more](/gallery/kitchen.html)
     imageurl: /assets/img/kitchenbenchtop.jpg
     imagealt: Kitchen Benchtops
   - title: Outdoor living
