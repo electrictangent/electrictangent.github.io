@@ -14,8 +14,11 @@ galleryitems:
   - imageurl: gallery/kitchen/bowl31611c47-5ad4-404e-8a56-290cc0fe6c2e.png
     imagealt: Item4
     vertical: true
-  - imageurl: gallery/indoor/09.jpg
+  - imageurl: gallery/indoor/1000002315.jpg
     imagealt: Rimu BreadBoard
     vertical: true
+  - imageurl: gallery/indoor/1000002351.jpg
+    imagealt: Rimu Ornament Boxes
+    vertical: false
 ---
 {% include uielements/gallery-page.html galleryitems=page.galleryitems %}
